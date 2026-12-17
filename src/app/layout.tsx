@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -17,6 +18,8 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  alternates: { canonical: "/" },
   title: "Aurelia Developers & Estate | Luxury Plots & Villas in Lahore, Islamabad & Bahawalpur",
   description:
     "Premier living and high-yield real estate investments across Lahore, Islamabad & Bahawalpur. 5, 10 Marla & 1 Kanal plots on 4-year easy installments. Overseas Pakistanis desk.",
@@ -25,7 +28,15 @@ export const metadata: Metadata = {
     description:
       "Now booking Phase II — 5, 10 Marla & 1 Kanal plots on 4-year installment plans.",
     type: "website",
+    url: "/",
     locale: "en_PK",
+    siteName: "Aurelia Developers & Estate",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Aurelia Developers & Estate",
+    description:
+      "Now booking Phase II — 5, 10 Marla & 1 Kanal plots on 4-year installment plans.",
   },
 };
 

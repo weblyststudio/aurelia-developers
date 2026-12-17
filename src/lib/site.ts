@@ -5,6 +5,9 @@
  */
 export const WHATSAPP_NUMBER = "923059948787";
 
+/** Public address used for link previews and the canonical URL. */
+export const SITE_URL = "https://aurelia-developers-weblyst.vercel.app";
+
 export const BRAND = {
   name: "Aurelia",
   full: "Aurelia Developers & Estate",
