@@ -1,5 +1,6 @@
+import { ArrowUpRight } from "lucide-react";
 import { Logo } from "./ui";
-import { BRAND, NAV_LINKS } from "@/lib/site";
+import { AGENCY, BRAND, NAV_LINKS, waLink } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -23,11 +24,23 @@ export default function Footer() {
           </nav>
         </div>
         <div className="gold-hairline my-8 h-px" />
-        <p className="text-[11px] leading-relaxed text-mist/80">
-          {BRAND.full} — Demo Showcase. All projects, prices, approvals and figures shown are
-          illustrative only and do not constitute an offer. Authority names (LDA, CDA, DHA) are
-          referenced as examples of regulatory approval and imply no affiliation.
-        </p>
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+          <p className="max-w-2xl text-[11px] leading-relaxed text-mist/80">
+            {BRAND.full} — Demo Showcase. All projects, prices, approvals and figures shown are
+            illustrative only and do not constitute an offer. Authority names (LDA, CDA, DHA) are
+            referenced as examples of regulatory approval and imply no affiliation.
+          </p>
+          <a
+            href={waLink(AGENCY.message, AGENCY.whatsapp)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-gold/30 px-4 py-2 text-xs text-ivory/70 transition-colors hover:border-gold hover:text-ivory sm:self-auto"
+          >
+            Built by
+            <span className="font-semibold text-gold">{AGENCY.name}</span>
+            <ArrowUpRight className="h-3.5 w-3.5 text-gold transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </a>
+        </div>
       </div>
     </footer>
   );
